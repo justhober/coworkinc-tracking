@@ -1,6 +1,6 @@
 {
 	"name": "@mailflare/plugin-tracking",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"private": true,
 	"type": "module",
 	"exports": {
@@ -24,7 +24,7 @@
 			"domains:read",
 			"email:transformHtml"
 		],
-		"repository": "coworkinc/plugin-tracking"
+		"repository": "justhober/coworkinc-tracking"
 	},
 	"dependencies": {
 		"@mailflare/plugin-sdk": "*"
